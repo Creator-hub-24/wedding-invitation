@@ -289,8 +289,10 @@ p{margin:0 0 1em}
 .count .label{margin-top:12px}
 .cd-note{text-align:center;margin:22px 0 0;font:italic 1.1rem var(--serif);min-height:1.4em;color:var(--on-main)}
 @media (max-width:540px){
-  .count{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:28px}
-  .count>div:nth-child(3){border-left:0}
+  /* phones: keep days, hours, minutes and seconds on one line */
+  .count>div{padding:4px 2px}
+  .count b{font-size:clamp(1.7rem,9vw,2.8rem)}
+  .count .label{margin-top:8px;font-size:10px;letter-spacing:.06em}
 }
 </style>
 <section class="solid cd" aria-label="Countdown">
